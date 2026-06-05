@@ -1,10 +1,10 @@
 import { Module } from '@nestjs/common';
 import { UsersService } from './users.service';
 import { UsersController } from './users.controller';
-import { PrismaModule } from '../prisma/prisma.module';
+import { JwtConfigModule } from 'src/jwt-config/jwt-config.module';
 
 @Module({
-  imports: [PrismaModule],
+  imports: [JwtConfigModule],
   controllers: [UsersController],
   providers: [UsersService],
 })
